@@ -32,13 +32,13 @@
     /*Home page content */
     <div class="main-container">
         <section>
-            <h1> Canberra Modern</h1>
-                <h2> Conservation through participation</h2>
+            <h1>Canberra Modern</h1>
+                <h2>Conservation through participation</h2>
                     <p class= "acknowledgement"> Canberra Modern acknowledges the Ngunnawal and Ngambri peoples as the traditional custodians of the Canberra region, and respects their continuing culture and connection to this land 
                     </p>
         </section>
         <section>
-            <h3> Upcoming Events</h3>
+            <h3>Upcoming Events</h3>
                 <section class="events-carousel" aria-label="Events carousel">
                     <div class="carousel-container">
                         <div class="carousel-track">
@@ -67,23 +67,46 @@
         </section>
         <section>
             <h3>Latest News</h3>
-                <section>
-                    <img src="news1.jpg" alt="News 1 image">
-                        <div class="news-content">
-                            <h4>News Title 1</h4>
-                                <p>Brief description of news item 1.</p>
-                                /*Expandable news content?*/
-                                    <button class="news-info-btn" aria-label="More info about News 1">More Info</button>
+                <div class="news-item">
+                    <section class="expandable-content">
+                        <details>
+                            <summary>
+                                <img src="heritagefestival.jpg" alt="Heritage Festival 2026 banner image">
+                                <h4>Heritage Festival 2026</h4>
+                                <button class="news-info-btn" aria-label="More info about Heritage Festival 2026">More Info</button>
+                            </summary>
+                                <p>Content from ACT Government Environment site, Heritage Festival: 
+https://www.environment.act.gov.au/heritage/heritage-festival
 
-                        </div>
-                </section>
+The 2026 Canberra and Region Heritage Festival is back from Saturday 11 April to Sunday 10 May.
+
+The Canberra and Region Heritage Festival is coordinated by ACT Heritage, part of the ACT Government’s City and Environment Directorate.
+ACT Heritage works with the community to recognise, protect and celebrate heritage places and objects in our region.
+
+The festival is a celebration of our rich heritage and invites the community to come together, share stories, explore traditions and discover the cultural connections that have shaped our city.
+
+The 2026 festival theme Mid-Century - innovation, change and optimism explores a distinctive period in Canberra’s development that is unique in Australia to the Territory.
+
+You’ll learn about the buildings, ideas and people that helped shape Canberra into the city it is today.</p>
+                        </details>
+                    </section>
+                </div>
         </section>
         <section>
-            <h3>Architecture Tour</h3>
-                <p>Listen and discover the stories behind the design and conservation efforts that preserve Canberra's architectural heritage.</p>
-                /*Play latest broadcast?*/
-                <img src="tour.jpg" alt="Architecture Tour image">
-                <button class="tour-info-btn" aria-label="More info about Architecture Tour">More Info</button>
+            <h3>Contact Us</h3>
+            <div class="contact-container">
+    <h2>Contact Us</h2>
+    <form action="YOUR_FORM_SERVICE_URL" method="POST">
+        <input type="text" name="name" placeholder="Name" required>
+        <input type="email" name="email" placeholder="Email" required>
+        <textarea name="message" placeholder="Message"></textarea>
+        <div class="checkbox">
+            <input type="checkbox" id="signup" name="signup" value="yes">
+            <label for="signup">Sign up for our newsletter</label>
+        </div>
+        <button type="submit">Submit</button>
+    </form>
+</div>
         </section>
     </div>
 
